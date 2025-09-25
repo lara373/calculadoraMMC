@@ -1,0 +1,87 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+.pai {
+    height: 360px;
+    box-shadow: 0 0 10px 2px black;
+    background-color: rgb(255, 187, 61);
+    text-align: center;
+    border: 1px solid #000;
+    padding: 20px;
+    border-radius: 10px;
+    width: 310px;
+}
+
+.baixo {
+    margin-top: 20px;
+}
+
+.calcular {
+    cursor: pointer;
+    border-radius: 5px;
+    border: black;
+    width: 100%;
+    padding: 7px;
+    color: orange;
+    background-color: black;
+    margin-top: 20px;
+}
+
+.peso, .altura {
+    margin-top: 10px;
+}
+
+.formulario {
+    flex-wrap: wrap;
+    text-align: justify;
+    display: flex;
+}
+
+label, input {
+    width: 100%;
+}
+
+input {
+    margin-bottom: 5px;
+    padding: 2px 5px;
+    outline: none;
+    background-color: rgb(255 231 185);
+    border-radius: 5px;
+    border: none;
+}
+
+label {
+    margin-bottom: 3px;
+}
+
+.result {
+    margin-top: 50px;
+    width: 100%;
+    background-color: black;
+    padding: 10px;
+}
+
+.none {
+    display: none;
+}
+
+.result {
+    margin-top: 15px;
+    padding: 10px;
+    background-color: black;
+    color: white;             
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
